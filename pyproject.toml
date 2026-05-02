@@ -1,0 +1,41 @@
+[project]
+name = "modok"
+version = "0.0.1"
+description = "This project is a toolset for Obsidian Vault, to help quickly and efficiently create notes using Obsidian Vault."
+authors = [{name = "Rishabh Anand", email = "rishabhanandxz@gmail.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fire",
+    "gitpython",
+    "python-dotenv",
+    "rich",
+]
+
+[project.scripts]
+modok = "modok.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/modok"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+]
+
+[tool.ruff]
+line-length = 140
+target-version = "py314"
+
+[tool.mypy]
+python_version = "3.14"
+ignore_missing_imports = true
+strict_optional = false
