@@ -1,7 +1,7 @@
 # Modok
 
-[![GitHub Actions Build Status](https://github.com/TheFenrisLycaon/MODOK-Tools/actions/workflows/build.yml/badge.svg)](https://github.com/TheFenrisLycaon/MODOK-Tools/actions/)
-[![GitHub Actions Build Status](https://github.com/TheFenrisLycaon/MODOK-Tools/actions/workflows/mkdocs.yml/badge.svg)](https://github.com/TheFenrisLycaon/MODOK-Tools/actions/)
+[![GitHub Actions Build Status](https://github.com/TheFenrisLycaon/MODOK/actions/workflows/build.yml/badge.svg)](https://github.com/TheFenrisLycaon/MODOK-Tools/actions/)
+[![GitHub Actions Build Status](https://github.com/TheFenrisLycaon/MODOK/actions/workflows/mkdocs.yml/badge.svg)](https://github.com/TheFenrisLycaon/MODOK-Tools/actions/)
 
 A comprehensive toolset designed for rapid note creation using the Obsidian Vault.
 
